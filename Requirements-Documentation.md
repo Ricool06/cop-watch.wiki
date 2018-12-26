@@ -17,5 +17,8 @@ The following are some personas that will guide the development of cop-watch in 
 - Wants detailed information so that stories can possibly be derived from it.
 - Wants quickly digestible data so that research into a possible story is efficient.
 - Wants accessibility so that she is able to read on the go using mobile devices.
-- Wants to know public opinion so that she can 
-#### Peeves
+- Wants to know public opinion so that she can represent all points of view.
+#### Dislikes
+- Wasted time from slow and unreliable services.
+- Services she is unable to use on the go.
+- Incorrect data as it could harm her career.
