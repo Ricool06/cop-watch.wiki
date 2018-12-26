@@ -61,9 +61,25 @@ The following are some personas that will guide the development of cop-watch in 
 - Inaccurate data that harms her cause.
 - Dishonesty and opaqueness from services she uses.
 - Disrespect for privacy.
-- Online security.
+- Lack of online security.
 ***
 
 ### Charlie the Chief (Constable)
 ![Chief Constable Andy Marsh (Credit to Avon & Somerset Constabulary)](https://github.com/Ricool06/cop-watch/blob/master/assets/charlie-chief.jpg)
+#### Details
+- 60 years old.
+- Fairly tech savvy.
+- Efficient.
+- Caring but logical.
+- Employed as a Chief Constable.
+#### Goals & Needs
+- Wants accurate, up to date information so that he can react quickly to changes in demand for policing.
+- Wants a good desktop experience so that his work done at a desk is comfortable and quick.
+- Wants to be able to interact with the public so that he can communicate police strategy effectively.
+- Wants to investigate other constabularies so that he can compare against and improve his own.
+#### Dislikes
+- Inaccurate data that misrepresents his constabulary.
+- Lack of online security that might expose his private information as a public figure.
+- Biased sites that negatively portray the police.
+- Lack of accountability.
 ***
