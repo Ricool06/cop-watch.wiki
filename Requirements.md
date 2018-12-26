@@ -63,3 +63,7 @@ The following are some personas that will guide the development of cop-watch in 
 - Disrespect for privacy.
 - Online security.
 ***
+
+### Charlie the Chief (Constable)
+![Chief Constable Andy Marsh (Credit to Avon & Somerset Constabulary)](https://github.com/Ricool06/cop-watch/blob/master/assets/charlie-chief.jpg)
+***
