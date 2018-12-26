@@ -33,5 +33,11 @@ The following are some personas that will guide the development of cop-watch in 
 - Conversationalist.
 - Employed as a builder.
 #### Goals & Needs
-- 
+- Wants interesting facts so that he has something to chat about with his mates.
+- Wants to share and discuss things he finds online so that he has some fun during his down time.
+- Wants to be able to access the site on his phone so he can sit on the sofa, or have fun on his lunch break.
 #### Dislikes
+- Verbose, complex, uninteresting information.
+- Systems that don't accommodate his big hands.
+- Not being able to show his mates something when he wants to.
+
