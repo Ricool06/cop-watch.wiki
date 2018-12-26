@@ -1,0 +1,21 @@
+# Requirements Documentation
+
+Personas help guide the development of an application, and provide a reference to a developer to facilitate quick technical decision making by asking, "what would the user want?"
+The following are some personas that will guide the development of cop-watch in this way.
+
+## Personas
+
+### Jenny the Journalist
+![Stacey Dooley (Credit to Heat magazine).](https://github.com/Ricool06/cop-watch/blob/master/assets/jenny-journalist.png)
+#### Details
+- 31 years old.
+- Fairly tech savvy.
+- Well travelled.
+- Always on the go.
+- Employed as a journalist.
+#### Goals & Needs
+- Wants detailed information so that stories can possibly be derived from it.
+- Wants quickly digestible data so that research into a possible story is efficient.
+- Wants accessibility so that she is able to read on the go using mobile devices.
+- Wants to know public opinion so that she can 
+#### Peeves
