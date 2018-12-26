@@ -1,4 +1,4 @@
-# Requirements Documentation
+# Requirements
 
 Personas help guide the development of an application, and provide a reference to a developer to facilitate quick technical decision making by asking, "what would the user want?"
 The following are some personas that will guide the development of cop-watch in this way.
@@ -25,3 +25,13 @@ The following are some personas that will guide the development of cop-watch in 
 
 ### Steve the Citizen
 ![Ross Kemp (Credit to Wiki Commons)](https://github.com/Ricool06/cop-watch/blob/master/assets/steve-citizen.jpg)
+#### Details
+- 54 years old.
+- Not so tech savvy.
+- Every-man, proper bloke's bloke.
+- Loves his mates at the pub.
+- Conversationalist.
+- Employed as a builder.
+#### Goals & Needs
+- 
+#### Dislikes
