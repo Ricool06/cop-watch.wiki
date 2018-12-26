@@ -4,6 +4,7 @@ Personas help guide the development of an application, and provide a reference t
 The following are some personas that will guide the development of cop-watch in this way.
 
 ## Personas
+***
 
 ### Jenny the Journalist
 ![Stacey Dooley (Credit to Heat magazine).](https://github.com/Ricool06/cop-watch/blob/master/assets/jenny-journalist.png)
@@ -41,4 +42,23 @@ The following are some personas that will guide the development of cop-watch in 
 - Verbose, complex, uninteresting information.
 - Systems that don't accommodate his big hands.
 - Not being able to show his mates something when he wants to.
+***
 
+### Ashley the Activist
+![https://www.flickr.com/photos/johnnysilvercloud/31496920614/in/photostream/ (Credit to Johnny Silvercloud)](https://github.com/Ricool06/cop-watch/blob/master/assets/ashley-activist.jpg)
+#### Details
+- 54 years old.
+- Not so tech savvy.
+- Every-man, proper bloke's bloke.
+- Loves his mates at the pub.
+- Conversationalist.
+- Employed as a builder.
+#### Goals & Needs
+- Wants interesting facts so that he has something to chat about with his mates.
+- Wants to share and discuss things he finds online so that he has some fun during his down time.
+- Wants to be able to access the site on his phone so he can sit on the sofa, or have fun on his lunch break.
+#### Dislikes
+- Verbose, complex, uninteresting information.
+- Systems that don't accommodate his big hands.
+- Not being able to show his mates something when he wants to.
+***
