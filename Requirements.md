@@ -22,3 +22,6 @@ The following are some personas that will guide the development of cop-watch in 
 - Wasted time from slow and unreliable services.
 - Services she is unable to use on the go.
 - Incorrect data as it could harm her career.
+
+### Steve the Citizen
+![Ross Kemp (Credit to Wiki Commons)](https://github.com/Ricool06/cop-watch/blob/master/assets/steve-citizen.jpg)
